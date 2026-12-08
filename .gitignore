@@ -1,0 +1,18 @@
+# secrets
+.env
+.env.local
+
+# dependencies and builds
+node_modules/
+backend/.venv/
+__pycache__/
+*.pyc
+frontend/.next/
+*.tsbuildinfo
+
+# runtime data (database, generated media)
+backend/data/
+
+# local tooling
+.claude/
+.DS_Store
